@@ -1,16 +1,28 @@
-## Hi there 👋
+# 👋 Olá, eu sou Henri Kim
 
-<!--
-**rodrigueshenri-sketch/rodrigueshenri-sketch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 Sobre mim
+- 🎓 Estudante de Desenvolvimento de Sistemas
+- 🥇 Competidor Worldskills de eletrônica #16
+- 💻 Experiência em projetos acadêmicos e pessoais com Java, Python, JS/TS e C/C++
+- 🌱 Atualmente aprendendo sobre desenvolvimento de sistemas embarcados com STM32
+- 🎯 Objetivo: atuar como desenvolvedor júnior em empresas de tecnologia
 
-Here are some ideas to get you started:
+## 🛠️ Tecnologias
+- Linguagens: Java, Python, JS/TS, C/C++
+- Banco de Dados: MySQL, SQLite
+- Ferramentas: Git, VS Code, Linux
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📂 Projetos em destaque
+- [github.com/B0463/hkcpu](HKcpu) – Assembler e CPU 8bit no logisim
+- [github.com/B0463/TickTackToe_CLI_CPP](TickTackToe) – Jogo da velha CLI com C++
+- [github.com/B0463/blockchain_test](blockchain_test) – Um modelo educacional intuitivo da blockchain (PoW)
+- [github.com/B0463/RocketLabCLI](RocketLabCLI) – Simulador CLI de minifoguetes
+- [github.com/B0463/BJT_Amplifier_Visualizer](BJT_AV) – Um modelo educacional intuitivo do transistor BJT
+
+## 📫 Contato
+- Email: hkimpr40@gmail.com
+- LinkedIn: [linkedin.com/in/henri-kim-pinheiro-rodrigues-08047b424](link)
+- GitHub: [github.com/B0463](link)
+
+---
+✨ Este README foi pensado para **recrutadores**, destacando minhas habilidades técnicas e projetos aplicados.
