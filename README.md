@@ -1,5 +1,7 @@
 # 👋 Olá, eu sou Henri Kim
 
+<img align='center' src="https://github.com/rodrigueshenri-sketch/rodrigueshenri-sketch/blob/main/octocat-1796133387674.png" width="215">
+
 ## 🚀 Sobre mim
 - 🎓 Estudante de Desenvolvimento de Sistemas
 - 🥇 Competidor Worldskills de eletrônica #16
