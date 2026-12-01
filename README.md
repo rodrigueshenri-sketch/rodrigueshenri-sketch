@@ -19,7 +19,7 @@
 - [TickTackToe](https://github.com/B0463/TickTackToe_CLI_CPP) – Jogo da velha CLI com C++
 - [blockchain_test](https://github.com/B0463/blockchain_test) – Um modelo educacional intuitivo da blockchain (PoW)
 - [RocketLabCLI](https://github.com/B0463/RocketLabCLI) – Simulador CLI de minifoguetes
-- [BJT_AV](https://github.com/B0463/BJT_Amplifier_Visualizer)[BJT_AV] – Um modelo educacional intuitivo do transistor BJT
+- [BJT_AV](https://github.com/B0463/BJT_Amplifier_Visualizer) – Um modelo educacional intuitivo do transistor BJT
 
 ## 📫 Contato
 - Email: hkimpr40@gmail.com
